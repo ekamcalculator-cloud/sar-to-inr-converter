@@ -1,2 +1,10 @@
-# sar-to-inr-converter
-Fast online SAR to INR Converter tool by Ekam Calculator to convert Saudi Riyals to Indian Rupees directly in the browser.
+# SAR to INR Converter
+
+A fast, browser-based currency conversion utility built as part of **Ekam Calculator** to convert Saudi Riyals (SAR) into Indian Rupees (INR) quickly without heavy setup.
+
+## Overview
+- Designed for quick everyday SAR to INR conversions directly in the browser.
+- Lightweight structure aligned with standalone utilities from Ekam Calculator.
+
+## Live Tool
+Use the live tool on [Ekam Calculator – SAR to INR Converter](https://ekamcalculator.com/sar-to-inr-converter/).
